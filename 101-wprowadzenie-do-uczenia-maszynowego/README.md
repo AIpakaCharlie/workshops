@@ -1,29 +1,35 @@
-# 101 Wprowadzenie do uczenia maszynowego
+# Warsztat 101 — Wprowadzenie do uczenia maszynowego
 
-Ten warsztat prowadzi przez pierwszy praktyczny przep?yw Machine Learningu w Pythonie: od tabeli z danymi, przez podzia? na dane treningowe i testowe, a? po ocen? modelu i strojenie hiperparametr?w.
+W tym warsztacie przejdziesz przez kolejne etapy pracy z modelem uczenia maszynowego w Pythonie. Zaczniesz od tabeli z danymi, podzielisz dane na zbiory treningowy i testowy, a potem ocenisz model i dostroisz jego hiperparametry.
 
 ## Dla kogo
 
-Dla os?b, kt?re znaj? podstawy Pythona i chc? zrozumie?, jak wygl?da praca z modelem ML w praktyce. Nie zak?adamy wcze?niejszej znajomo?ci `scikit-learn`.
+Dla osób, które znają podstawy Pythona i chcą zrozumieć, jak w praktyce wygląda praca z modelem uczenia maszynowego (ang. *machine learning*, ML). Nie zakładamy wcześniejszej znajomości biblioteki scikit-learn.
 
-## Czego si? nauczysz
+## Czego się nauczysz
 
-- r??nicowa? klasyfikacj? i regresj?,
-- dzieli? dane na `X` i `y`, treningowe i testowe,
-- trenowa? modele przez `fit()` i wykonywa? predykcje przez `predict()`,
-- ocenia? klasyfikacj? i regresj? r??nymi metrykami,
-- por?wnywa? model z naiwnym baseline'em,
-- rozpoznawa? pierwsze objawy overfittingu,
-- u?ywa? `Pipeline`, `GridSearchCV` i hiperparametr?w,
-- interpretowa? wyniki zamiast patrze? tylko na jedn? liczb?.
+- odróżniać klasyfikację od regresji,
+- rozdzielać cechy `X` i zmienną docelową `y` oraz dzielić dane na zbiory treningowy i testowy,
+- trenować modele metodą `fit()` i wykonywać predykcje metodą `predict()`,
+- oceniać modele klasyfikacji i regresji za pomocą odpowiednich metryk,
+- porównywać wyniki modelu z prostym modelem odniesienia (ang. *baseline*),
+- rozpoznawać oznaki przeuczenia (ang. *overfitting*),
+- łączyć skalowanie cech z modelem za pomocą `Pipeline` i stroić hiperparametry za pomocą `GridSearchCV`,
+- interpretować wyniki z uwzględnieniem kilku metryk.
 
-## Kolejne notebooki
+## Kolejne notatniki
 
-1. [`01-klasyfikacja-iris-random-forest.ipynb`](./01-klasyfikacja-iris-random-forest.ipynb) - klasyfikacja gatunku irysa, macierz pomy?ek i wa?ne cechy.
-2. [`02-regresja-california-ridge.ipynb`](./02-regresja-california-ridge.ipynb) - regresja liniowa i Ridge na California Housing, baseline i metryki regresji.
-3. [`03-strojenie-hiperparametr?w.ipynb`](./03-strojenie-hiperparametr?w.ipynb) - notatnik z gwiazdk?: strojenie hiperparametr?w Random Forest, koszt obliczeniowy i post?p treningu.
+1. [Klasyfikacja gatunków irysów metodą lasu losowego](./01-klasyfikacja-iris-random-forest.ipynb) — macierz pomyłek i ważność cech.
+2. [Regresja na zbiorze California Housing](./02-regresja-california-ridge.ipynb) — regresja liniowa, regresja grzbietowa (Ridge), model odniesienia i metryki.
+3. [Strojenie hiperparametrów](./03-strojenie-hiperparametr%C3%B3w.ipynb) — notatnik z gwiazdką. Dostroisz las losowy i sprawdzisz postęp oraz koszt obliczeniowy eksperymentu.
 
-## Przygotowanie ?rodowiska
+## Przygotowanie środowiska
+
+Jeśli dopiero instalujesz Pythona lub Jupytera, zacznij od [warsztatu 0](../0%20Instalacja%20Pythona/README.md).
+
+W katalogu tego warsztatu wykonaj polecenia odpowiednie dla swojego systemu.
+
+### Windows (PowerShell)
 
 ```powershell
 python -m venv .venv
@@ -32,7 +38,7 @@ python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-Na macOS/Linux aktywacja ?rodowiska wygl?da zwykle tak:
+### macOS i Linux
 
 ```bash
 python3 -m venv .venv
@@ -41,6 +47,6 @@ python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-## Uwaga o czasie dzia?ania
+## Czas działania
 
-Trzeci notebook celowo pokazuje koszt strojenia hiperparametr?w i mo?e trwa? kilka minut. To cz??? lekcji: lepsze eksperymenty wymagaj? czasu, wi?c trzeba ?wiadomie planowa? siatk? parametr?w.
+Trzeci notatnik pokazuje koszt strojenia hiperparametrów. W zależności od sprzętu eksperyment może potrwać kilka minut lub dłużej. Liczba kombinacji w siatce parametrów wpływa na czas obliczeń.
